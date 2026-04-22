@@ -1,0 +1,1031 @@
+@prefix : <http://www.uoc.edu/eudamed#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.uoc.edu/eudamed#> .
+
+<http://www.uoc.edu/eudamed#> rdf:type owl:Ontology ;
+                               owl:versionIRI <http://www.uoc.edu/eudamed/1.0.0> ;
+                               <http://purl.org/dc/terms/created> "2026-04-08" ;
+                               <http://purl.org/dc/terms/creator> "Álvaro Alcaide Ariza y Albert Contreras Gómez" ;
+                               <http://purl.org/dc/terms/description> "This ontology semantically models the European catalogue of high-risk medical devices and in vitro diagnostic devices under the regulatory framework of the European Regulations MDR (EU 2017/745) and IVDR (EU 2017/746). The ontology structurally represents the information contained in the European EUDAMED database, relating entities such as devices, their manufacturers, risks, among other data."@en ;
+                               <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> ;
+                               <http://purl.org/dc/terms/title> "European Catalogue of Medical Devices and In Vitro Diagnostics Ontology (EUDAMED - MDR/IVDR)"@en ;
+                               <http://purl.org/vocab/vann/preferredNamespacePrefix> "eudamed" ;
+                               <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.uoc.edu/eudamed#" ;
+                               owl:versionInfo "1.0.0" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.uoc.edu/eudamed#affected_device_type
+:affected_device_type rdf:type owl:ObjectProperty ;
+                      rdfs:subPropertyOf owl:topObjectProperty ;
+                      rdfs:domain :Risk ;
+                      rdfs:range :Device ;
+                      rdfs:comment "Indicates the specific class or type of medical device that is affected by a particular risk or hazard."@en ;
+                      rdfs:label "Affected Device Type"@en .
+
+
+###  http://www.uoc.edu/eudamed#causedByRisk
+:causedByRisk rdf:type owl:ObjectProperty ;
+              rdfs:subPropertyOf owl:topObjectProperty ;
+              rdfs:domain :Incident ;
+              rdfs:range :Risk ;
+              rdfs:comment "Relates a reported incident to the specific risk that caused it."@en ;
+              rdfs:label "Caused By Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#hasManufacturer
+:hasManufacturer rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdfs:domain :Device ;
+                 rdfs:range :Organization ;
+                 rdfs:comment "Relates a medical device to its responsible manufacturing organization."@en ;
+                 rdfs:label "Has Manufacturer"@en .
+
+
+###  http://www.uoc.edu/eudamed#involvesDevice
+:involvesDevice rdf:type owl:ObjectProperty ;
+                rdfs:subPropertyOf owl:topObjectProperty ;
+                rdfs:domain :Incident ;
+                rdfs:range :Device ;
+                rdfs:comment "Relates an incident or a corrective action to the specific medical device involved."@en ;
+                rdfs:label "Involves Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#reportingEntity
+:reportingEntity rdf:type owl:ObjectProperty ;
+                 rdfs:subPropertyOf owl:topObjectProperty ;
+                 rdfs:domain :Incident ;
+                 rdfs:range :Organization ;
+                 rdfs:comment "The entity, typically a manufacturer or organization, that reports the medical device incident."@en ;
+                 rdfs:label "Reporting Entity"@en .
+
+
+###  http://www.uoc.edu/eudamed#resolvesIncident
+:resolvesIncident rdf:type owl:ObjectProperty ;
+                  rdfs:subPropertyOf owl:topObjectProperty ;
+                  rdfs:domain :FSCA ;
+                  rdfs:range :Incident ;
+                  rdfs:comment "Relates a field safety corrective action (FSCA) to the incident it aims to resolve."@en ;
+                  rdfs:label "Resolves Incident"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.uoc.edu/eudamed#action_date
+:action_date rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :FSCA ;
+             rdfs:range xsd:date ;
+             rdfs:comment "The date when the field safety corrective action was initiated."@en ;
+             rdfs:label "Action Date"@en .
+
+
+###  http://www.uoc.edu/eudamed#action_type
+:action_type rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :FSCA ;
+             rdfs:range xsd:string ;
+             rdfs:comment "The specific type of field safety corrective action implemented."@en ;
+             rdfs:label "Action Type"@en .
+
+
+###  http://www.uoc.edu/eudamed#authorization_number
+:authorization_number rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf owl:topDataProperty ;
+                      rdf:type owl:FunctionalProperty ;
+                      rdfs:domain :Organization ;
+                      rdfs:range xsd:string ;
+                      rdfs:comment "The official authorization number granted to the manufacturer."@en ;
+                      rdfs:label "Authorization Number"@en .
+
+
+###  http://www.uoc.edu/eudamed#closure_date
+:closure_date rdf:type owl:DatatypeProperty ;
+              rdfs:subPropertyOf owl:topDataProperty ;
+              rdfs:domain :FSCA ;
+              rdfs:range xsd:date ;
+              rdfs:comment "The date when the corrective action was officially closed."@en ;
+              rdfs:label "Closure Date"@en .
+
+
+###  http://www.uoc.edu/eudamed#competent_authority
+:competent_authority rdf:type owl:DatatypeProperty ;
+                     rdfs:subPropertyOf owl:topDataProperty ;
+                     rdfs:domain :Organization ;
+                     rdfs:range xsd:string ;
+                     rdfs:comment "The national competent authority supervising the manufacturer."@en ;
+                     rdfs:label "Competent Authority"@en .
+
+
+###  http://www.uoc.edu/eudamed#contact_email
+:contact_email rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Organization ;
+               rdfs:range xsd:string ;
+               rdfs:comment "The email address for the organization."@en ;
+               rdfs:label "Contact Email"@en .
+
+
+###  http://www.uoc.edu/eudamed#corrective_action_taken
+:corrective_action_taken rdf:type owl:DatatypeProperty ;
+                         rdfs:subPropertyOf owl:topDataProperty ;
+                         rdf:type owl:FunctionalProperty ;
+                         rdfs:domain :Incident ;
+                         rdfs:range xsd:boolean ;
+                         rdfs:comment "Indicates whether a corrective action was taken following the incident."@en ;
+                         rdfs:label "Corrective Action Taken"@en .
+
+
+###  http://www.uoc.edu/eudamed#countries_affected
+:countries_affected rdf:type owl:DatatypeProperty ;
+                    rdfs:subPropertyOf owl:topDataProperty ;
+                    rdfs:domain :FSCA ;
+                    rdfs:range xsd:string ;
+                    rdfs:comment "A list of the countries affected by the corrective action."@en ;
+                    rdfs:label "Countries Affected"@en .
+
+
+###  http://www.uoc.edu/eudamed#country
+:country rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdfs:domain :Organization ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The country where the manufacturer is located."@en ;
+         rdfs:label "Country"@en .
+
+
+###  http://www.uoc.edu/eudamed#country_reported
+:country_reported rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty ;
+                  rdfs:domain :Incident ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "The country where the incident was officially reported."@en ;
+                  rdfs:label "Country Reported"@en .
+
+
+###  http://www.uoc.edu/eudamed#description
+:description rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:range xsd:string ;
+             rdfs:comment "A detailed textual description of the entity, event, or action."@en ;
+             rdfs:label "Description"@en .
+
+
+###  http://www.uoc.edu/eudamed#detection_date
+:detection_date rdf:type owl:DatatypeProperty ;
+                rdfs:subPropertyOf owl:topDataProperty ;
+                rdfs:domain :Incident ;
+                rdfs:range xsd:date ;
+                rdfs:comment "The date when the incident was first detected."@en ;
+                rdfs:label "Detection Date"@en .
+
+
+###  http://www.uoc.edu/eudamed#device_id
+:device_id rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdf:type owl:FunctionalProperty ;
+           rdfs:domain :Device ;
+           rdfs:range xsd:string ;
+           rdfs:comment "The unique identifier for the medical device."@en ;
+           rdfs:label "Device ID"@en .
+
+
+###  http://www.uoc.edu/eudamed#device_name
+:device_name rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Device ;
+             rdfs:range xsd:string ;
+             rdfs:comment "The name of the medical device."@en ;
+             rdfs:label "Device Name"@en .
+
+
+###  http://www.uoc.edu/eudamed#devices_affected
+:devices_affected rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty ;
+                  rdfs:domain :FSCA ;
+                  rdfs:range xsd:integer ;
+                  rdfs:comment "The total number of devices affected by the corrective action."@en ;
+                  rdfs:label "Devices Affected"@en .
+
+
+###  http://www.uoc.edu/eudamed#eudamed_fsca_ref
+:eudamed_fsca_ref rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty ;
+                  rdf:type owl:FunctionalProperty ;
+                  rdfs:domain :FSCA ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "The official EUDAMED reference number for the corrective action."@en ;
+                  rdfs:label "EUDAMED FSCA Reference"@en .
+
+
+###  http://www.uoc.edu/eudamed#eudamed_incident_ref
+:eudamed_incident_ref rdf:type owl:DatatypeProperty ;
+                      rdfs:subPropertyOf owl:topDataProperty ;
+                      rdf:type owl:FunctionalProperty ;
+                      rdfs:domain :Incident ;
+                      rdfs:range xsd:string ;
+                      rdfs:comment "The official EUDAMED reference number for the reported incident."@en ;
+                      rdfs:label "EUDAMED Incident Reference"@en .
+
+
+###  http://www.uoc.edu/eudamed#eudamed_srn
+:eudamed_srn rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdf:type owl:FunctionalProperty ;
+             rdfs:domain :Organization ;
+             rdfs:range xsd:string ;
+             rdfs:comment "The Single Registration Number assigned to the organization in EUDAMED."@en ;
+             rdfs:label "EUDAMED SRN"@en .
+
+
+###  http://www.uoc.edu/eudamed#event_date
+:event_date rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty ;
+            rdfs:domain :Incident ;
+            rdfs:range xsd:date ;
+            rdfs:comment "The actual date when the adverse event or incident occurred."@en ;
+            rdfs:label "Event Date"@en .
+
+
+###  http://www.uoc.edu/eudamed#fsca_id
+:fsca_id rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdf:type owl:FunctionalProperty ;
+         rdfs:domain :FSCA ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The unique identifier for the field safety corrective action."@en ;
+         rdfs:label "FSCA ID"@en .
+
+
+###  http://www.uoc.edu/eudamed#imdrf_code
+:imdrf_code rdf:type owl:DatatypeProperty ;
+            rdfs:subPropertyOf owl:topDataProperty ;
+            rdf:type owl:FunctionalProperty ;
+            rdfs:domain :Risk ;
+            rdfs:range xsd:string ;
+            rdfs:comment "The IMDRF nomenclature code assigned to the risk or incident."@en ;
+            rdfs:label "IMDRF Code"@en .
+
+
+###  http://www.uoc.edu/eudamed#incident_id
+:incident_id rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdf:type owl:FunctionalProperty ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:string ;
+             rdfs:comment "The unique identifier for the reported incident."@en ;
+             rdfs:label "Incident ID"@en .
+
+
+###  http://www.uoc.edu/eudamed#incident_type
+:incident_type rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Incident ;
+               rdfs:range xsd:string ;
+               rdfs:comment "The specific type or classification of the reported incident."@en ;
+               rdfs:label "Incident Type"@en .
+
+
+###  http://www.uoc.edu/eudamed#intended_purpose
+:intended_purpose rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty ;
+                  rdfs:domain :Device ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "The intended medical purpose of the device."@en ;
+                  rdfs:label "Intended Purpose"@en .
+
+
+###  http://www.uoc.edu/eudamed#is_active
+:is_active rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :Device ;
+           rdfs:range xsd:boolean ;
+           rdfs:comment "Indicates whether the medical device is an active electronic device."@en ;
+           rdfs:label "Is Active"@en .
+
+
+###  http://www.uoc.edu/eudamed#is_implantable
+:is_implantable rdf:type owl:DatatypeProperty ;
+                rdfs:subPropertyOf owl:topDataProperty ;
+                rdfs:domain :Device ;
+                rdfs:range xsd:boolean ;
+                rdfs:comment "Indicates whether the medical device is intended to be implanted."@en ;
+                rdfs:label "Is Implantable"@en .
+
+
+###  http://www.uoc.edu/eudamed#is_ivd
+:is_ivd rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf owl:topDataProperty ;
+        rdfs:domain :Device ;
+        rdfs:range xsd:boolean ;
+        rdfs:comment "Indicates whether the device is an in vitro diagnostic device."@en ;
+        rdfs:label "Is IVD"@en .
+
+
+###  http://www.uoc.edu/eudamed#is_reusable
+:is_reusable rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Device ;
+             rdfs:range xsd:boolean ;
+             rdfs:comment "Indicates whether the medical device is designed to be reusable."@en ;
+             rdfs:label "Is Reusable"@en .
+
+
+###  http://www.uoc.edu/eudamed#manufacturer_id
+:manufacturer_id rdf:type owl:DatatypeProperty ;
+                 rdfs:subPropertyOf owl:topDataProperty ;
+                 rdfs:domain :Organization ;
+                 rdfs:range xsd:string ;
+                 rdfs:comment "The unique identifier for the manufacturer."@en ;
+                 rdfs:label "Manufacturer ID"@en .
+
+
+###  http://www.uoc.edu/eudamed#name
+:name rdf:type owl:DatatypeProperty ;
+      rdfs:subPropertyOf owl:topDataProperty ;
+      rdfs:domain :Risk ;
+      rdfs:range xsd:string ;
+      rdfs:comment "The name of the organization."@en ;
+      rdfs:label "Name"@en .
+
+
+###  http://www.uoc.edu/eudamed#outcome
+:outcome rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdfs:domain :Incident ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The final clinical or operational outcome of the incident."@en ;
+         rdfs:label "Outcome"@en .
+
+
+###  http://www.uoc.edu/eudamed#patient_age
+:patient_age rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:integer ;
+             rdfs:comment "The age of the patient involved in the reported incident."@en ;
+             rdfs:label "Patient Age"@en .
+
+
+###  http://www.uoc.edu/eudamed#patient_sex
+:patient_sex rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:string ;
+             rdfs:comment "The sex of the patient involved in the incident."@en ;
+             rdfs:label "Patient Sex"@en .
+
+
+###  http://www.uoc.edu/eudamed#probability
+:probability rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Risk ;
+             rdfs:range xsd:string ;
+             rdfs:comment "The estimated probability of the risk occurring."@en ;
+             rdfs:label "Probability"@en .
+
+
+###  http://www.uoc.edu/eudamed#regulatory_frame
+:regulatory_frame rdf:type owl:DatatypeProperty ;
+                  rdfs:subPropertyOf owl:topDataProperty ;
+                  rdfs:domain :Device ;
+                  rdfs:range xsd:string ;
+                  rdfs:comment "The regulatory framework or legislation governing the device."@en ;
+                  rdfs:label "Regulatory Frame"@en .
+
+
+###  http://www.uoc.edu/eudamed#report_date
+:report_date rdf:type owl:DatatypeProperty ;
+             rdfs:subPropertyOf owl:topDataProperty ;
+             rdfs:domain :Incident ;
+             rdfs:range xsd:date ;
+             rdfs:comment "The date when the incident was formally reported to the authorities."@en ;
+             rdfs:label "Report Date"@en .
+
+
+###  http://www.uoc.edu/eudamed#risk_category
+:risk_category rdf:type owl:DatatypeProperty ;
+               rdfs:subPropertyOf owl:topDataProperty ;
+               rdfs:domain :Risk ;
+               rdfs:range xsd:string ;
+               rdfs:comment "The broader category to which the specific risk belongs."@en ;
+               rdfs:label "Risk Category"@en .
+
+
+###  http://www.uoc.edu/eudamed#risk_id
+:risk_id rdf:type owl:DatatypeProperty ;
+         rdfs:subPropertyOf owl:topDataProperty ;
+         rdf:type owl:FunctionalProperty ;
+         rdfs:domain :Risk ;
+         rdfs:range xsd:string ;
+         rdfs:comment "The unique identifier for the risk record."@en ;
+         rdfs:label "Risk ID"@en .
+
+
+###  http://www.uoc.edu/eudamed#risk_name
+:risk_name rdf:type owl:DatatypeProperty ;
+           rdfs:subPropertyOf owl:topDataProperty ;
+           rdfs:domain :Risk ;
+           rdfs:range xsd:string ;
+           rdfs:comment "The descriptive name of the identified risk."@en ;
+           rdfs:label "Risk Name"@en .
+
+
+###  http://www.uoc.edu/eudamed#scope
+:scope rdf:type owl:DatatypeProperty ;
+       rdfs:subPropertyOf owl:topDataProperty ;
+       rdfs:domain :FSCA ;
+       rdfs:range xsd:string ;
+       rdfs:comment "The operational scope of the corrective action."@en ;
+       rdfs:label "Scope"@en .
+
+
+###  http://www.uoc.edu/eudamed#severity
+:severity rdf:type owl:DatatypeProperty ;
+          rdfs:subPropertyOf owl:topDataProperty ;
+          rdfs:domain :Risk ;
+          rdfs:range xsd:string ;
+          rdfs:comment "The severity level associated with the risk or the incident."@en ;
+          rdfs:label "Severity"@en .
+
+
+###  http://www.uoc.edu/eudamed#status
+:status rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf owl:topDataProperty ;
+        rdfs:domain :FSCA ;
+        rdfs:range xsd:string ;
+        rdfs:comment "The current status of the corrective action."@en ;
+        rdfs:label "Status"@en .
+
+
+###  http://www.uoc.edu/eudamed#udi_di
+:udi_di rdf:type owl:DatatypeProperty ;
+        rdfs:subPropertyOf owl:topDataProperty ;
+        rdf:type owl:FunctionalProperty ;
+        rdfs:domain :Device ;
+        rdfs:range xsd:string ;
+        rdfs:comment "The Unique Device Identification Device Identifier."@en ;
+        rdfs:label "UDI-DI"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.uoc.edu/eudamed#ActiveDevice
+:ActiveDevice rdf:type owl:Class ;
+              rdfs:subClassOf :Device ;
+              rdfs:comment "A medical device whose operation depends on a source of electrical energy."@en ;
+              rdfs:label "Active Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#ActiveImplant
+:ActiveImplant rdf:type owl:Class ;
+               rdfs:subClassOf :Device ;
+               rdfs:comment "An active implantable medical device."@en ;
+               rdfs:label "Active Implant"@en .
+
+
+###  http://www.uoc.edu/eudamed#ClassC
+:ClassC rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass ;
+        rdfs:comment "High patient risk or moderate public health risk in vitro diagnostic devices according to the In Vitro Diagnostic Regulation (IVDR)."@en ;
+        rdfs:label "Class C"@en .
+
+
+###  http://www.uoc.edu/eudamed#ClassD
+:ClassD rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass ;
+        rdfs:comment "High patient and public health risk in vitro diagnostic devices according to the In Vitro Diagnostic Regulation (IVDR)."@en ;
+        rdfs:label "Class D"@en .
+
+
+###  http://www.uoc.edu/eudamed#ClassI
+:ClassI rdf:type owl:Class ;
+        rdfs:subClassOf :RiskClass ;
+        rdfs:comment "Low risk medical devices according to the Medical Device Regulation (MDR)."@en ;
+        rdfs:label "Class I"@en .
+
+
+###  http://www.uoc.edu/eudamed#ClassIII
+:ClassIII rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass ;
+          rdfs:comment "High risk medical devices according to the Medical Device Regulation (MDR)."@en ;
+          rdfs:label "Class III"@en .
+
+
+###  http://www.uoc.edu/eudamed#ClassIIa
+:ClassIIa rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass ;
+          rdfs:comment "Medium-low risk medical devices according to the Medical Device Regulation (MDR)."@en ;
+          rdfs:label "Class IIa"@en .
+
+
+###  http://www.uoc.edu/eudamed#ClassIIb
+:ClassIIb rdf:type owl:Class ;
+          rdfs:subClassOf :RiskClass ;
+          rdfs:comment "Medium-high risk medical devices according to the Medical Device Regulation (MDR)."@en ;
+          rdfs:label "Class IIb"@en .
+
+
+###  http://www.uoc.edu/eudamed#ContaminationRisk
+:ContaminationRisk rdf:type owl:Class ;
+                   rdfs:subClassOf :Risk ;
+                   rdfs:comment "A risk associated with the chemical or biological contamination of a device."@en ;
+                   rdfs:label "Contamination Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#CriticalRisk
+:CriticalRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk ;
+              rdfs:comment "A risk associated with a medical device that has a critical severity level."@en ;
+              rdfs:label "Critical Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#CybersecurityRisk
+:CybersecurityRisk rdf:type owl:Class ;
+                   rdfs:subClassOf :Risk ;
+                   rdfs:comment "A risk related to unauthorized access or software vulnerabilities in a medical device."@en ;
+                   rdfs:label "Cybersecurity Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#Device
+:Device rdf:type owl:Class ;
+        rdfs:subClassOf [ rdf:type owl:Restriction ;
+                          owl:onProperty :hasManufacturer ;
+                          owl:allValuesFrom :Organization
+                        ] ;
+        rdfs:comment "A medical device or in vitro diagnostic device registered in the European EUDAMED database."@en ;
+        rdfs:label "Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#DiagnosticRisk
+:DiagnosticRisk rdf:type owl:Class ;
+                rdfs:subClassOf :Risk ;
+                rdfs:comment "A risk of false positive or false negative results in diagnostic devices."@en ;
+                rdfs:label "Diagnostic Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#FSCA
+:FSCA rdf:type owl:Class ;
+      rdfs:comment "A Field Safety Corrective Action (FSCA) taken to reduce a risk of death or serious deterioration in the state of health associated with the use of a medical device."@en ;
+      rdfs:label "Field Safety Corrective Action"@en .
+
+
+###  http://www.uoc.edu/eudamed#HighRiskDevice
+:HighRiskDevice rdf:type owl:Class ;
+                rdfs:subClassOf :Device ;
+                rdfs:comment "A medical device classified as having a high risk to patients, typically corresponding to Class III under MDR."@en ;
+                rdfs:label "High Risk Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#ImplantableActiveDevice
+:ImplantableActiveDevice rdf:type owl:Class ;
+                         rdfs:subClassOf :Device ;
+                         rdfs:comment "An active medical device intended to be completely or partially introduced into the human body."@en ;
+                         rdfs:label "Implantable Active Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#InSituCorrection
+:InSituCorrection rdf:type owl:Class ;
+                  rdfs:subClassOf :FSCA ;
+                  rdfs:comment "A field safety corrective action performed on a medical device at its location of use."@en ;
+                  rdfs:label "In Situ Correction"@en .
+
+
+###  http://www.uoc.edu/eudamed#InVitroDiagnostic
+:InVitroDiagnostic rdf:type owl:Class ;
+                   rdfs:subClassOf :Device ;
+                   rdfs:comment "A medical device intended to be used in vitro for the examination of specimens derived from the human body."@en ;
+                   rdfs:label "In Vitro Diagnostic"@en .
+
+
+###  http://www.uoc.edu/eudamed#Incident
+:Incident rdf:type owl:Class ;
+          rdfs:subClassOf [ rdf:type owl:Restriction ;
+                            owl:onProperty :involvesDevice ;
+                            owl:someValuesFrom :Device
+                          ] ;
+          rdfs:comment "A reported incident or adverse event associated with a specific medical device."@en ;
+          rdfs:label "Incident"@en .
+
+
+###  http://www.uoc.edu/eudamed#InfectionRisk
+:InfectionRisk rdf:type owl:Class ;
+               rdfs:subClassOf :Risk ;
+               rdfs:comment "A risk related to biological contamination and subsequent infection."@en ;
+               rdfs:label "Infection Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#InjuryRisk
+:InjuryRisk rdf:type owl:Class ;
+            rdfs:subClassOf :Risk ;
+            rdfs:comment "A risk that can cause physical harm or injury to a patient or user."@en ;
+            rdfs:label "Injury Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#InterferenceRisk
+:InterferenceRisk rdf:type owl:Class ;
+                  rdfs:subClassOf :Risk ;
+                  rdfs:comment "A risk caused by electromagnetic or physical interference affecting device performance."@en ;
+                  rdfs:label "Interference Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#MalfunctionRisk
+:MalfunctionRisk rdf:type owl:Class ;
+                 rdfs:subClassOf :Risk ;
+                 rdfs:comment "A risk associated with the failure of a device to perform its intended function."@en ;
+                 rdfs:label "Malfunction Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#MaterialRisk
+:MaterialRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk ;
+              rdfs:comment "A risk associated with the degradation, wear, or toxicity of device materials."@en ;
+              rdfs:label "Material Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#NearMissIncident
+:NearMissIncident rdf:type owl:Class ;
+                  rdfs:subClassOf :Incident ;
+                  rdfs:comment "An incident involving a medical device that did not result in patient harm or adverse health outcomes, but had the potential to do so if it had not been intercepted or due to chance."@en ;
+                  rdfs:label "Near Miss Incident"@en .
+
+
+###  http://www.uoc.edu/eudamed#Organization
+:Organization rdf:type owl:Class ;
+              rdfs:comment "The manufacturer or organization responsible for the medical device."@en ;
+              rdfs:label "Organization"@en .
+
+
+###  http://www.uoc.edu/eudamed#RadiationRisk
+:RadiationRisk rdf:type owl:Class ;
+               rdfs:subClassOf :Risk ;
+               rdfs:comment "A risk related to unintended or excessive exposure to radiation from a device."@en ;
+               rdfs:label "Radiation Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#Recall
+:Recall rdf:type owl:Class ;
+        rdfs:subClassOf :FSCA ;
+        rdfs:comment "A corrective action taken to remove a specific medical device from the market."@en ;
+        rdfs:label "Recall"@en .
+
+
+###  http://www.uoc.edu/eudamed#Risk
+:Risk rdf:type owl:Class ;
+      rdfs:comment "An identified risk associated with a medical device, categorized according to the IMDRF nomenclature."@en ;
+      rdfs:label "Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#RiskClass
+:RiskClass rdf:type owl:Class ;
+           rdfs:comment "The regulatory risk classification of a medical device or in vitro diagnostic device according to European regulations (MDR and IVDR)."@en ;
+           rdfs:label "Risk Class"@en .
+
+
+###  http://www.uoc.edu/eudamed#SafetyAlert
+:SafetyAlert rdf:type owl:Class ;
+             rdfs:subClassOf :FSCA ;
+             rdfs:comment "A notification issued to provide important safety information regarding a medical device."@en ;
+             rdfs:label "Safety Alert"@en .
+
+
+###  http://www.uoc.edu/eudamed#SelfTestDevice
+:SelfTestDevice rdf:type owl:Class ;
+                rdfs:subClassOf :Device ;
+                rdfs:comment "An in vitro diagnostic device intended to be used by a layperson."@en ;
+                rdfs:label "Self Test Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#SeniorIncident
+:SeniorIncident rdf:type owl:Class ;
+                rdfs:subClassOf :Incident ;
+                rdfs:comment "A reported medical device incident where the affected patient is a senior citizen (over 65 years old)."@en ;
+                rdfs:label "Senior Incident"@en .
+
+
+###  http://www.uoc.edu/eudamed#SeriousIncident
+:SeriousIncident rdf:type owl:Class ;
+                 rdfs:subClassOf :Incident ;
+                 rdfs:comment "An incident that directly or indirectly led to severe health deterioration or death of a patient."@en ;
+                 rdfs:label "Serious Incident"@en .
+
+
+###  http://www.uoc.edu/eudamed#SingleUseDevice
+:SingleUseDevice rdf:type owl:Class ;
+                 rdfs:subClassOf :Device ;
+                 rdfs:comment "A medical device intended to be used on an individual patient during a single procedure."@en ;
+                 rdfs:label "Single Use Device"@en .
+
+
+###  http://www.uoc.edu/eudamed#SoftwareRisk
+:SoftwareRisk rdf:type owl:Class ;
+              rdfs:subClassOf :Risk ;
+              rdfs:comment "A risk arising from software errors, bugs, or failures in a medical device."@en ;
+              rdfs:label "Software Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#UserNotice
+:UserNotice rdf:type owl:Class ;
+            rdfs:subClassOf :FSCA ;
+            rdfs:comment "A communication sent to device users regarding its safe usage or updates."@en ;
+            rdfs:label "User Notice"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://dbpedia.org/resource/Medical_device
+<http://dbpedia.org/resource/Medical_device> rdf:type owl:NamedIndividual ;
+                                             owl:sameAs :DEV-001 ;
+                                             rdfs:comment "An instrument, apparatus, implant, in vitro reagent, or similar article intended for use in the diagnosis, prevention, or treatment of disease or other conditions."@en ;
+                                             rdfs:label "Medical device"@en .
+
+
+###  http://www.uoc.edu/eudamed#DEV-001
+
+###  http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> rdf:type owl:NamedIndividual ;
+                                        owl:sameAs :MAN-001 ;
+                                        rdfs:comment "A global producer of medical devices and therapies, headquartered in Ireland, that operates primarily in the healthcare and biotechnology industries."@en ;
+                                        rdfs:label "Medtronic"@en .
+
+
+###  http://www.uoc.edu/eudamed#MAN-001
+
+###  http://dbpedia.org/resource/Risk
+<http://dbpedia.org/resource/Risk> rdf:type owl:NamedIndividual ;
+                                   owl:sameAs :RSK-003 ;
+                                   rdfs:comment "The possibility of something bad happening, often defined as the combination of the probability of a hazardous event and its negative consequences."@en ;
+                                   rdfs:label "Risk"@en .
+
+
+###  http://www.uoc.edu/eudamed#RSK-003
+
+###  http://www.uoc.edu/eudamed#DEV-001
+:DEV-001 rdf:type owl:NamedIndividual ,
+                  :ClassIII ,
+                  :ImplantableActiveDevice ;
+         :hasManufacturer :MAN-001 ;
+         :device_name "HeartMate 3 VLAD" ;
+         :intended_purpose "Ventricular assist device for end-stage heart failure" ;
+         :is_active "true"^^xsd:boolean ;
+         :is_implantable "true"^^xsd:boolean ;
+         :is_ivd "false"^^xsd:boolean ;
+         :is_reusable "false"^^xsd:boolean ;
+         :regulatory_frame "MDR" ;
+         :udi_di "(01)00380740009095" ;
+         rdfs:comment "An instance representing the HeartMate 3 LVAD medical device."@en ;
+         rdfs:label "DEV-001"@en .
+
+
+###  http://www.uoc.edu/eudamed#FSCA-001
+:FSCA-001 rdf:type owl:NamedIndividual ,
+                   :SafetyAlert ;
+          :resolvesIncident :INC-001 ;
+          :action_date "2024-02-01"^^xsd:date ;
+          :countries_affected "EU-wide" ;
+          :description "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0." ;
+          :devices_affected 850 ;
+          :eudamed_fsca_ref "EU-FSCA-2024-000001" ;
+          :scope "All HeartMate 3 LVAD units implanted since 2020" ;
+          :status "Open" ;
+          rdfs:comment "An instance representing a specific field safety corrective action."@en ;
+          rdfs:label "FSCA-001"@en .
+
+
+###  http://www.uoc.edu/eudamed#INC-001
+:INC-001 rdf:type owl:NamedIndividual ,
+                  :SeriousIncident ;
+         :causedByRisk :RSK-003 ;
+         :involvesDevice :DEV-001 ;
+         :reportingEntity :MAN-001 ;
+         :corrective_action_taken "true"^^xsd:boolean ;
+         :country_reported "Germany" ;
+         :description "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." ;
+         :detection_date "2024-01-10"^^xsd:date ;
+         :eudamed_incident_ref "EU-INC-2024-000001" ;
+         :event_date "2024-01-08"^^xsd:date ;
+         :outcome "Serious patient injury - embolic stroke" ;
+         :patient_age 58 ;
+         :patient_sex "Male" ;
+         :report_date "2024-01-15"^^xsd:date ;
+         rdfs:comment "An instance representing a specific reported medical device incident."@en ;
+         rdfs:label "INC-001"@en .
+
+
+###  http://www.uoc.edu/eudamed#MAN-001
+:MAN-001 rdf:type owl:NamedIndividual ,
+                  :Organization ;
+         :authorization_number "IE/2017/001234" ;
+         :competent_authority "Health Products Regulatory Authority (HPRA)" ;
+         :contact_email "regulatory@medtronic.com" ;
+         :country "Ireland" ;
+         :eudamed_srn "SRN-IE-MED-0001" ;
+         :name "Medtronic plc" ;
+         rdfs:comment "An instance representing the device manufacturer Medtronic plc."@en ;
+         rdfs:label "MAN-001"@en .
+
+
+###  http://www.uoc.edu/eudamed#RSK-003
+:RSK-003 rdf:type owl:NamedIndividual ,
+                  :InjuryRisk ,
+                  [ rdf:type owl:Restriction ;
+                    owl:onProperty :affected_device_type ;
+                    owl:someValuesFrom :ImplantableActiveDevice
+                  ] ;
+         :description "Thrombus formation on device surface causing embolic events" ;
+         :imdrf_code "A0201" ;
+         :probability "Low" ;
+         :risk_category "Patient Harm" ;
+         :risk_name "Thrombosis - device-related" ;
+         :severity "Critical" ;
+         rdfs:comment "An instance representing the identified risk of thrombosis associated with a device."@en ;
+         rdfs:label "RSK-003"@en .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ActiveDevice
+                :ActiveImplant
+                :ImplantableActiveDevice
+                :InVitroDiagnostic
+                :SelfTestDevice
+                :SingleUseDevice
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :ContaminationRisk
+                :CybersecurityRisk
+                :DiagnosticRisk
+                :InfectionRisk
+                :InjuryRisk
+                :InterferenceRisk
+                :MalfunctionRisk
+                :MaterialRisk
+                :RadiationRisk
+                :SoftwareRisk
+              )
+] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+  owl:members ( :InSituCorrection
+                :Recall
+                :SafetyAlert
+                :UserNotice
+              )
+] .
+
+
+#################################################################
+#    Rules
+#################################################################
+
+<urn:swrl:var#d> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#i> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#age> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+<urn:swrl:var#r> rdf:type <http://www.w3.org/2003/11/swrl#Variable> .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Device ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#classPredicate> :ClassIII ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :HighRiskDevice ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Incident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :patient_age ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#age>
+                                                                ] ;
+                                                      rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                                 rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#BuiltinAtom> ;
+                                                                             <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThan> ;
+                                                                             <http://www.w3.org/2003/11/swrl#arguments> [ rdf:type rdf:List ;
+                                                                                                                          rdf:first <urn:swrl:var#age> ;
+                                                                                                                          rdf:rest [ rdf:type rdf:List ;
+                                                                                                                                     rdf:first 50 ;
+                                                                                                                                     rdf:rest rdf:nil
+                                                                                                                                   ]
+                                                                                                                        ]
+                                                                           ] ;
+                                                                 rdf:rest rdf:nil
+                                                               ]
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :SeniorIncident ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+[ rdf:type <http://www.w3.org/2003/11/swrl#Imp> ;
+   <http://www.w3.org/2003/11/swrl#body> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :Risk ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r>
+                                                     ] ;
+                                           rdf:rest [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                                      rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> ;
+                                                                  <http://www.w3.org/2003/11/swrl#propertyPredicate> :severity ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> ;
+                                                                  <http://www.w3.org/2003/11/swrl#argument2> "Critical"
+                                                                ] ;
+                                                      rdf:rest rdf:nil
+                                                    ]
+                                         ] ;
+   <http://www.w3.org/2003/11/swrl#head> [ rdf:type <http://www.w3.org/2003/11/swrl#AtomList> ;
+                                           rdf:first [ rdf:type <http://www.w3.org/2003/11/swrl#ClassAtom> ;
+                                                       <http://www.w3.org/2003/11/swrl#classPredicate> :CriticalRisk ;
+                                                       <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r>
+                                                     ] ;
+                                           rdf:rest rdf:nil
+                                         ]
+ ] .
+
+###  Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/

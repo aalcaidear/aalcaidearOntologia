@@ -1,0 +1,985 @@
+<http://www.uoc.edu/eudamed#> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Ontology> .
+<http://www.uoc.edu/eudamed#> <http://www.w3.org/2002/07/owl#versionIRI> <http://www.uoc.edu/eudamed/1.0.0> .
+<http://www.uoc.edu/eudamed#> <http://purl.org/dc/terms/created> "2026-04-08" .
+<http://www.uoc.edu/eudamed#> <http://purl.org/dc/terms/creator> "Álvaro Alcaide Ariza y Albert Contreras Gómez" .
+<http://www.uoc.edu/eudamed#> <http://purl.org/dc/terms/description> "This ontology semantically models the European catalogue of high-risk medical devices and in vitro diagnostic devices under the regulatory framework of the European Regulations MDR (EU 2017/745) and IVDR (EU 2017/746). The ontology structurally represents the information contained in the European EUDAMED database, relating entities such as devices, their manufacturers, risks, among other data."@en .
+<http://www.uoc.edu/eudamed#> <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by/4.0/> .
+<http://www.uoc.edu/eudamed#> <http://purl.org/dc/terms/title> "European Catalogue of Medical Devices and In Vitro Diagnostics Ontology (EUDAMED - MDR/IVDR)"@en .
+<http://www.uoc.edu/eudamed#> <http://purl.org/vocab/vann/preferredNamespacePrefix> "eudamed" .
+<http://www.uoc.edu/eudamed#> <http://purl.org/vocab/vann/preferredNamespaceUri> "http://www.uoc.edu/eudamed#" .
+<http://www.uoc.edu/eudamed#> <http://www.w3.org/2002/07/owl#versionInfo> "1.0.0" .
+# 
+# 
+# #################################################################
+# #
+# #    Annotation properties
+# #
+# #################################################################
+# 
+# 
+# http://purl.org/dc/terms/created
+<http://purl.org/dc/terms/created> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/description
+<http://purl.org/dc/terms/description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/dc/terms/title
+<http://purl.org/dc/terms/title> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespacePrefix
+<http://purl.org/vocab/vann/preferredNamespacePrefix> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# http://purl.org/vocab/vann/preferredNamespaceUri
+<http://purl.org/vocab/vann/preferredNamespaceUri> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AnnotationProperty> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Datatypes
+# #
+# #################################################################
+# 
+# 
+# http://www.w3.org/2001/XMLSchema#date
+<http://www.w3.org/2001/XMLSchema#date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2000/01/rdf-schema#Datatype> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Object Properties
+# #
+# #################################################################
+# 
+# 
+# http://www.uoc.edu/eudamed#affected_device_type
+<http://www.uoc.edu/eudamed#affected_device_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/eudamed#affected_device_type> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/eudamed#affected_device_type> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#affected_device_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#affected_device_type> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates the specific class or type of medical device that is affected by a particular risk or hazard."@en .
+<http://www.uoc.edu/eudamed#affected_device_type> <http://www.w3.org/2000/01/rdf-schema#label> "Affected Device Type"@en .
+# 
+# http://www.uoc.edu/eudamed#causedByRisk
+<http://www.uoc.edu/eudamed#causedByRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/eudamed#causedByRisk> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/eudamed#causedByRisk> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#causedByRisk> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#causedByRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a reported incident to the specific risk that caused it."@en .
+<http://www.uoc.edu/eudamed#causedByRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Caused By Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#hasManufacturer
+<http://www.uoc.edu/eudamed#hasManufacturer> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/eudamed#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/eudamed#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a medical device to its responsible manufacturing organization."@en .
+<http://www.uoc.edu/eudamed#hasManufacturer> <http://www.w3.org/2000/01/rdf-schema#label> "Has Manufacturer"@en .
+# 
+# http://www.uoc.edu/eudamed#involvesDevice
+<http://www.uoc.edu/eudamed#involvesDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/eudamed#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/eudamed#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates an incident or a corrective action to the specific medical device involved."@en .
+<http://www.uoc.edu/eudamed#involvesDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Involves Device"@en .
+# 
+# http://www.uoc.edu/eudamed#reportingEntity
+<http://www.uoc.edu/eudamed#reportingEntity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/eudamed#reportingEntity> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/eudamed#reportingEntity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#reportingEntity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#reportingEntity> <http://www.w3.org/2000/01/rdf-schema#comment> "The entity, typically a manufacturer or organization, that reports the medical device incident."@en .
+<http://www.uoc.edu/eudamed#reportingEntity> <http://www.w3.org/2000/01/rdf-schema#label> "Reporting Entity"@en .
+# 
+# http://www.uoc.edu/eudamed#resolvesIncident
+<http://www.uoc.edu/eudamed#resolvesIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#ObjectProperty> .
+<http://www.uoc.edu/eudamed#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topObjectProperty> .
+<http://www.uoc.edu/eudamed#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "Relates a field safety corrective action (FSCA) to the incident it aims to resolve."@en .
+<http://www.uoc.edu/eudamed#resolvesIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Resolves Incident"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Data properties
+# #
+# #################################################################
+# 
+# 
+# http://www.uoc.edu/eudamed#action_date
+<http://www.uoc.edu/eudamed#action_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#action_date> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#action_date> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#action_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#action_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The date when the field safety corrective action was initiated."@en .
+<http://www.uoc.edu/eudamed#action_date> <http://www.w3.org/2000/01/rdf-schema#label> "Action Date"@en .
+# 
+# http://www.uoc.edu/eudamed#action_type
+<http://www.uoc.edu/eudamed#action_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#action_type> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#action_type> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#action_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#action_type> <http://www.w3.org/2000/01/rdf-schema#comment> "The specific type of field safety corrective action implemented."@en .
+<http://www.uoc.edu/eudamed#action_type> <http://www.w3.org/2000/01/rdf-schema#label> "Action Type"@en .
+# 
+# http://www.uoc.edu/eudamed#authorization_number
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/2000/01/rdf-schema#comment> "The official authorization number granted to the manufacturer."@en .
+<http://www.uoc.edu/eudamed#authorization_number> <http://www.w3.org/2000/01/rdf-schema#label> "Authorization Number"@en .
+# 
+# http://www.uoc.edu/eudamed#closure_date
+<http://www.uoc.edu/eudamed#closure_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#closure_date> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#closure_date> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#closure_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#closure_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The date when the corrective action was officially closed."@en .
+<http://www.uoc.edu/eudamed#closure_date> <http://www.w3.org/2000/01/rdf-schema#label> "Closure Date"@en .
+# 
+# http://www.uoc.edu/eudamed#competent_authority
+<http://www.uoc.edu/eudamed#competent_authority> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#competent_authority> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#competent_authority> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#competent_authority> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#competent_authority> <http://www.w3.org/2000/01/rdf-schema#comment> "The national competent authority supervising the manufacturer."@en .
+<http://www.uoc.edu/eudamed#competent_authority> <http://www.w3.org/2000/01/rdf-schema#label> "Competent Authority"@en .
+# 
+# http://www.uoc.edu/eudamed#contact_email
+<http://www.uoc.edu/eudamed#contact_email> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#contact_email> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#contact_email> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#contact_email> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#contact_email> <http://www.w3.org/2000/01/rdf-schema#comment> "The email address for the organization."@en .
+<http://www.uoc.edu/eudamed#contact_email> <http://www.w3.org/2000/01/rdf-schema#label> "Contact Email"@en .
+# 
+# http://www.uoc.edu/eudamed#corrective_action_taken
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether a corrective action was taken following the incident."@en .
+<http://www.uoc.edu/eudamed#corrective_action_taken> <http://www.w3.org/2000/01/rdf-schema#label> "Corrective Action Taken"@en .
+# 
+# http://www.uoc.edu/eudamed#countries_affected
+<http://www.uoc.edu/eudamed#countries_affected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#countries_affected> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#countries_affected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#countries_affected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#countries_affected> <http://www.w3.org/2000/01/rdf-schema#comment> "A list of the countries affected by the corrective action."@en .
+<http://www.uoc.edu/eudamed#countries_affected> <http://www.w3.org/2000/01/rdf-schema#label> "Countries Affected"@en .
+# 
+# http://www.uoc.edu/eudamed#country
+<http://www.uoc.edu/eudamed#country> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#country> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#country> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#country> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#country> <http://www.w3.org/2000/01/rdf-schema#comment> "The country where the manufacturer is located."@en .
+<http://www.uoc.edu/eudamed#country> <http://www.w3.org/2000/01/rdf-schema#label> "Country"@en .
+# 
+# http://www.uoc.edu/eudamed#country_reported
+<http://www.uoc.edu/eudamed#country_reported> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#country_reported> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#country_reported> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#country_reported> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#country_reported> <http://www.w3.org/2000/01/rdf-schema#comment> "The country where the incident was officially reported."@en .
+<http://www.uoc.edu/eudamed#country_reported> <http://www.w3.org/2000/01/rdf-schema#label> "Country Reported"@en .
+# 
+# http://www.uoc.edu/eudamed#description
+<http://www.uoc.edu/eudamed#description> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#description> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#description> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#description> <http://www.w3.org/2000/01/rdf-schema#comment> "A detailed textual description of the entity, event, or action."@en .
+<http://www.uoc.edu/eudamed#description> <http://www.w3.org/2000/01/rdf-schema#label> "Description"@en .
+# 
+# http://www.uoc.edu/eudamed#detection_date
+<http://www.uoc.edu/eudamed#detection_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#detection_date> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#detection_date> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#detection_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#detection_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The date when the incident was first detected."@en .
+<http://www.uoc.edu/eudamed#detection_date> <http://www.w3.org/2000/01/rdf-schema#label> "Detection Date"@en .
+# 
+# http://www.uoc.edu/eudamed#device_id
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for the medical device."@en .
+<http://www.uoc.edu/eudamed#device_id> <http://www.w3.org/2000/01/rdf-schema#label> "Device ID"@en .
+# 
+# http://www.uoc.edu/eudamed#device_name
+<http://www.uoc.edu/eudamed#device_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#device_name> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#device_name> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#device_name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#device_name> <http://www.w3.org/2000/01/rdf-schema#comment> "The name of the medical device."@en .
+<http://www.uoc.edu/eudamed#device_name> <http://www.w3.org/2000/01/rdf-schema#label> "Device Name"@en .
+# 
+# http://www.uoc.edu/eudamed#devices_affected
+<http://www.uoc.edu/eudamed#devices_affected> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#devices_affected> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#devices_affected> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#devices_affected> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/eudamed#devices_affected> <http://www.w3.org/2000/01/rdf-schema#comment> "The total number of devices affected by the corrective action."@en .
+<http://www.uoc.edu/eudamed#devices_affected> <http://www.w3.org/2000/01/rdf-schema#label> "Devices Affected"@en .
+# 
+# http://www.uoc.edu/eudamed#eudamed_fsca_ref
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#comment> "The official EUDAMED reference number for the corrective action."@en .
+<http://www.uoc.edu/eudamed#eudamed_fsca_ref> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED FSCA Reference"@en .
+# 
+# http://www.uoc.edu/eudamed#eudamed_incident_ref
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#comment> "The official EUDAMED reference number for the reported incident."@en .
+<http://www.uoc.edu/eudamed#eudamed_incident_ref> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED Incident Reference"@en .
+# 
+# http://www.uoc.edu/eudamed#eudamed_srn
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#comment> "The Single Registration Number assigned to the organization in EUDAMED."@en .
+<http://www.uoc.edu/eudamed#eudamed_srn> <http://www.w3.org/2000/01/rdf-schema#label> "EUDAMED SRN"@en .
+# 
+# http://www.uoc.edu/eudamed#event_date
+<http://www.uoc.edu/eudamed#event_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#event_date> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#event_date> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#event_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#event_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The actual date when the adverse event or incident occurred."@en .
+<http://www.uoc.edu/eudamed#event_date> <http://www.w3.org/2000/01/rdf-schema#label> "Event Date"@en .
+# 
+# http://www.uoc.edu/eudamed#fsca_id
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for the field safety corrective action."@en .
+<http://www.uoc.edu/eudamed#fsca_id> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA ID"@en .
+# 
+# http://www.uoc.edu/eudamed#imdrf_code
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#comment> "The IMDRF nomenclature code assigned to the risk or incident."@en .
+<http://www.uoc.edu/eudamed#imdrf_code> <http://www.w3.org/2000/01/rdf-schema#label> "IMDRF Code"@en .
+# 
+# http://www.uoc.edu/eudamed#incident_id
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for the reported incident."@en .
+<http://www.uoc.edu/eudamed#incident_id> <http://www.w3.org/2000/01/rdf-schema#label> "Incident ID"@en .
+# 
+# http://www.uoc.edu/eudamed#incident_type
+<http://www.uoc.edu/eudamed#incident_type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#incident_type> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#incident_type> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#incident_type> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#incident_type> <http://www.w3.org/2000/01/rdf-schema#comment> "The specific type or classification of the reported incident."@en .
+<http://www.uoc.edu/eudamed#incident_type> <http://www.w3.org/2000/01/rdf-schema#label> "Incident Type"@en .
+# 
+# http://www.uoc.edu/eudamed#intended_purpose
+<http://www.uoc.edu/eudamed#intended_purpose> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#comment> "The intended medical purpose of the device."@en .
+<http://www.uoc.edu/eudamed#intended_purpose> <http://www.w3.org/2000/01/rdf-schema#label> "Intended Purpose"@en .
+# 
+# http://www.uoc.edu/eudamed#is_active
+<http://www.uoc.edu/eudamed#is_active> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#is_active> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#is_active> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#is_active> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#is_active> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the medical device is an active electronic device."@en .
+<http://www.uoc.edu/eudamed#is_active> <http://www.w3.org/2000/01/rdf-schema#label> "Is Active"@en .
+# 
+# http://www.uoc.edu/eudamed#is_implantable
+<http://www.uoc.edu/eudamed#is_implantable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#is_implantable> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#is_implantable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#is_implantable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#is_implantable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the medical device is intended to be implanted."@en .
+<http://www.uoc.edu/eudamed#is_implantable> <http://www.w3.org/2000/01/rdf-schema#label> "Is Implantable"@en .
+# 
+# http://www.uoc.edu/eudamed#is_ivd
+<http://www.uoc.edu/eudamed#is_ivd> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#is_ivd> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#is_ivd> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#is_ivd> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#is_ivd> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the device is an in vitro diagnostic device."@en .
+<http://www.uoc.edu/eudamed#is_ivd> <http://www.w3.org/2000/01/rdf-schema#label> "Is IVD"@en .
+# 
+# http://www.uoc.edu/eudamed#is_reusable
+<http://www.uoc.edu/eudamed#is_reusable> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#is_reusable> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#is_reusable> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#is_reusable> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#is_reusable> <http://www.w3.org/2000/01/rdf-schema#comment> "Indicates whether the medical device is designed to be reusable."@en .
+<http://www.uoc.edu/eudamed#is_reusable> <http://www.w3.org/2000/01/rdf-schema#label> "Is Reusable"@en .
+# 
+# http://www.uoc.edu/eudamed#manufacturer_id
+<http://www.uoc.edu/eudamed#manufacturer_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for the manufacturer."@en .
+<http://www.uoc.edu/eudamed#manufacturer_id> <http://www.w3.org/2000/01/rdf-schema#label> "Manufacturer ID"@en .
+# 
+# http://www.uoc.edu/eudamed#name
+<http://www.uoc.edu/eudamed#name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#name> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#name> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#name> <http://www.w3.org/2000/01/rdf-schema#comment> "The name of the organization."@en .
+<http://www.uoc.edu/eudamed#name> <http://www.w3.org/2000/01/rdf-schema#label> "Name"@en .
+# 
+# http://www.uoc.edu/eudamed#outcome
+<http://www.uoc.edu/eudamed#outcome> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#outcome> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#outcome> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#outcome> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#outcome> <http://www.w3.org/2000/01/rdf-schema#comment> "The final clinical or operational outcome of the incident."@en .
+<http://www.uoc.edu/eudamed#outcome> <http://www.w3.org/2000/01/rdf-schema#label> "Outcome"@en .
+# 
+# http://www.uoc.edu/eudamed#patient_age
+<http://www.uoc.edu/eudamed#patient_age> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#patient_age> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#patient_age> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#patient_age> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/eudamed#patient_age> <http://www.w3.org/2000/01/rdf-schema#comment> "The age of the patient involved in the reported incident."@en .
+<http://www.uoc.edu/eudamed#patient_age> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Age"@en .
+# 
+# http://www.uoc.edu/eudamed#patient_sex
+<http://www.uoc.edu/eudamed#patient_sex> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#patient_sex> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#patient_sex> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#patient_sex> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#patient_sex> <http://www.w3.org/2000/01/rdf-schema#comment> "The sex of the patient involved in the incident."@en .
+<http://www.uoc.edu/eudamed#patient_sex> <http://www.w3.org/2000/01/rdf-schema#label> "Patient Sex"@en .
+# 
+# http://www.uoc.edu/eudamed#probability
+<http://www.uoc.edu/eudamed#probability> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#probability> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#probability> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#probability> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#probability> <http://www.w3.org/2000/01/rdf-schema#comment> "The estimated probability of the risk occurring."@en .
+<http://www.uoc.edu/eudamed#probability> <http://www.w3.org/2000/01/rdf-schema#label> "Probability"@en .
+# 
+# http://www.uoc.edu/eudamed#regulatory_frame
+<http://www.uoc.edu/eudamed#regulatory_frame> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#regulatory_frame> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#regulatory_frame> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#regulatory_frame> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#regulatory_frame> <http://www.w3.org/2000/01/rdf-schema#comment> "The regulatory framework or legislation governing the device."@en .
+<http://www.uoc.edu/eudamed#regulatory_frame> <http://www.w3.org/2000/01/rdf-schema#label> "Regulatory Frame"@en .
+# 
+# http://www.uoc.edu/eudamed#report_date
+<http://www.uoc.edu/eudamed#report_date> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#report_date> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#report_date> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#report_date> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#report_date> <http://www.w3.org/2000/01/rdf-schema#comment> "The date when the incident was formally reported to the authorities."@en .
+<http://www.uoc.edu/eudamed#report_date> <http://www.w3.org/2000/01/rdf-schema#label> "Report Date"@en .
+# 
+# http://www.uoc.edu/eudamed#risk_category
+<http://www.uoc.edu/eudamed#risk_category> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#risk_category> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#risk_category> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#risk_category> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#risk_category> <http://www.w3.org/2000/01/rdf-schema#comment> "The broader category to which the specific risk belongs."@en .
+<http://www.uoc.edu/eudamed#risk_category> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Category"@en .
+# 
+# http://www.uoc.edu/eudamed#risk_id
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/2000/01/rdf-schema#comment> "The unique identifier for the risk record."@en .
+<http://www.uoc.edu/eudamed#risk_id> <http://www.w3.org/2000/01/rdf-schema#label> "Risk ID"@en .
+# 
+# http://www.uoc.edu/eudamed#risk_name
+<http://www.uoc.edu/eudamed#risk_name> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#risk_name> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#risk_name> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#risk_name> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#risk_name> <http://www.w3.org/2000/01/rdf-schema#comment> "The descriptive name of the identified risk."@en .
+<http://www.uoc.edu/eudamed#risk_name> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Name"@en .
+# 
+# http://www.uoc.edu/eudamed#scope
+<http://www.uoc.edu/eudamed#scope> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#scope> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#scope> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#scope> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#scope> <http://www.w3.org/2000/01/rdf-schema#comment> "The operational scope of the corrective action."@en .
+<http://www.uoc.edu/eudamed#scope> <http://www.w3.org/2000/01/rdf-schema#label> "Scope"@en .
+# 
+# http://www.uoc.edu/eudamed#severity
+<http://www.uoc.edu/eudamed#severity> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#severity> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#severity> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#severity> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#severity> <http://www.w3.org/2000/01/rdf-schema#comment> "The severity level associated with the risk or the incident."@en .
+<http://www.uoc.edu/eudamed#severity> <http://www.w3.org/2000/01/rdf-schema#label> "Severity"@en .
+# 
+# http://www.uoc.edu/eudamed#status
+<http://www.uoc.edu/eudamed#status> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#status> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#status> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#status> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#status> <http://www.w3.org/2000/01/rdf-schema#comment> "The current status of the corrective action."@en .
+<http://www.uoc.edu/eudamed#status> <http://www.w3.org/2000/01/rdf-schema#label> "Status"@en .
+# 
+# http://www.uoc.edu/eudamed#udi_di
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#DatatypeProperty> .
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/2000/01/rdf-schema#subPropertyOf> <http://www.w3.org/2002/07/owl#topDataProperty> .
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#FunctionalProperty> .
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/2000/01/rdf-schema#domain> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/2000/01/rdf-schema#range> <http://www.w3.org/2001/XMLSchema#string> .
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/2000/01/rdf-schema#comment> "The Unique Device Identification Device Identifier."@en .
+<http://www.uoc.edu/eudamed#udi_di> <http://www.w3.org/2000/01/rdf-schema#label> "UDI-DI"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Classes
+# #
+# #################################################################
+# 
+# 
+# http://www.uoc.edu/eudamed#ActiveDevice
+<http://www.uoc.edu/eudamed#ActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device whose operation depends on a source of electrical energy."@en .
+<http://www.uoc.edu/eudamed#ActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Active Device"@en .
+# 
+# http://www.uoc.edu/eudamed#ActiveImplant
+<http://www.uoc.edu/eudamed#ActiveImplant> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#comment> "An active implantable medical device."@en .
+<http://www.uoc.edu/eudamed#ActiveImplant> <http://www.w3.org/2000/01/rdf-schema#label> "Active Implant"@en .
+# 
+# http://www.uoc.edu/eudamed#ClassC
+<http://www.uoc.edu/eudamed#ClassC> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ClassC> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#RiskClass> .
+<http://www.uoc.edu/eudamed#ClassC> <http://www.w3.org/2000/01/rdf-schema#comment> "High patient risk or moderate public health risk in vitro diagnostic devices according to the In Vitro Diagnostic Regulation (IVDR)."@en .
+<http://www.uoc.edu/eudamed#ClassC> <http://www.w3.org/2000/01/rdf-schema#label> "Class C"@en .
+# 
+# http://www.uoc.edu/eudamed#ClassD
+<http://www.uoc.edu/eudamed#ClassD> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ClassD> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#RiskClass> .
+<http://www.uoc.edu/eudamed#ClassD> <http://www.w3.org/2000/01/rdf-schema#comment> "High patient and public health risk in vitro diagnostic devices according to the In Vitro Diagnostic Regulation (IVDR)."@en .
+<http://www.uoc.edu/eudamed#ClassD> <http://www.w3.org/2000/01/rdf-schema#label> "Class D"@en .
+# 
+# http://www.uoc.edu/eudamed#ClassI
+<http://www.uoc.edu/eudamed#ClassI> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ClassI> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#RiskClass> .
+<http://www.uoc.edu/eudamed#ClassI> <http://www.w3.org/2000/01/rdf-schema#comment> "Low risk medical devices according to the Medical Device Regulation (MDR)."@en .
+<http://www.uoc.edu/eudamed#ClassI> <http://www.w3.org/2000/01/rdf-schema#label> "Class I"@en .
+# 
+# http://www.uoc.edu/eudamed#ClassIII
+<http://www.uoc.edu/eudamed#ClassIII> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ClassIII> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#RiskClass> .
+<http://www.uoc.edu/eudamed#ClassIII> <http://www.w3.org/2000/01/rdf-schema#comment> "High risk medical devices according to the Medical Device Regulation (MDR)."@en .
+<http://www.uoc.edu/eudamed#ClassIII> <http://www.w3.org/2000/01/rdf-schema#label> "Class III"@en .
+# 
+# http://www.uoc.edu/eudamed#ClassIIa
+<http://www.uoc.edu/eudamed#ClassIIa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#RiskClass> .
+<http://www.uoc.edu/eudamed#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#comment> "Medium-low risk medical devices according to the Medical Device Regulation (MDR)."@en .
+<http://www.uoc.edu/eudamed#ClassIIa> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIa"@en .
+# 
+# http://www.uoc.edu/eudamed#ClassIIb
+<http://www.uoc.edu/eudamed#ClassIIb> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#RiskClass> .
+<http://www.uoc.edu/eudamed#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#comment> "Medium-high risk medical devices according to the Medical Device Regulation (MDR)."@en .
+<http://www.uoc.edu/eudamed#ClassIIb> <http://www.w3.org/2000/01/rdf-schema#label> "Class IIb"@en .
+# 
+# http://www.uoc.edu/eudamed#ContaminationRisk
+<http://www.uoc.edu/eudamed#ContaminationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk associated with the chemical or biological contamination of a device."@en .
+<http://www.uoc.edu/eudamed#ContaminationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Contamination Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#CriticalRisk
+<http://www.uoc.edu/eudamed#CriticalRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#CriticalRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#CriticalRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk associated with a medical device that has a critical severity level."@en .
+<http://www.uoc.edu/eudamed#CriticalRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Critical Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#CybersecurityRisk
+<http://www.uoc.edu/eudamed#CybersecurityRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to unauthorized access or software vulnerabilities in a medical device."@en .
+<http://www.uoc.edu/eudamed#CybersecurityRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Cybersecurity Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#Device
+<http://www.uoc.edu/eudamed#Device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#Device> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid1 .
+_:genid1 <http://www.w3.org/2002/07/owl#allValuesFrom> <http://www.uoc.edu/eudamed#Organization> .
+_:genid1 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/eudamed#hasManufacturer> .
+_:genid1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/eudamed#Device> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device or in vitro diagnostic device registered in the European EUDAMED database."@en .
+<http://www.uoc.edu/eudamed#Device> <http://www.w3.org/2000/01/rdf-schema#label> "Device"@en .
+# 
+# http://www.uoc.edu/eudamed#DiagnosticRisk
+<http://www.uoc.edu/eudamed#DiagnosticRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk of false positive or false negative results in diagnostic devices."@en .
+<http://www.uoc.edu/eudamed#DiagnosticRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Diagnostic Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#FSCA
+<http://www.uoc.edu/eudamed#FSCA> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#FSCA> <http://www.w3.org/2000/01/rdf-schema#comment> "A Field Safety Corrective Action (FSCA) taken to reduce a risk of death or serious deterioration in the state of health associated with the use of a medical device."@en .
+<http://www.uoc.edu/eudamed#FSCA> <http://www.w3.org/2000/01/rdf-schema#label> "Field Safety Corrective Action"@en .
+# 
+# http://www.uoc.edu/eudamed#HighRiskDevice
+<http://www.uoc.edu/eudamed#HighRiskDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device classified as having a high risk to patients, typically corresponding to Class III under MDR."@en .
+<http://www.uoc.edu/eudamed#HighRiskDevice> <http://www.w3.org/2000/01/rdf-schema#label> "High Risk Device"@en .
+# 
+# http://www.uoc.edu/eudamed#ImplantableActiveDevice
+<http://www.uoc.edu/eudamed#ImplantableActiveDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "An active medical device intended to be completely or partially introduced into the human body."@en .
+<http://www.uoc.edu/eudamed#ImplantableActiveDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Implantable Active Device"@en .
+# 
+# http://www.uoc.edu/eudamed#InSituCorrection
+<http://www.uoc.edu/eudamed#InSituCorrection> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#comment> "A field safety corrective action performed on a medical device at its location of use."@en .
+<http://www.uoc.edu/eudamed#InSituCorrection> <http://www.w3.org/2000/01/rdf-schema#label> "In Situ Correction"@en .
+# 
+# http://www.uoc.edu/eudamed#InVitroDiagnostic
+<http://www.uoc.edu/eudamed#InVitroDiagnostic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#InVitroDiagnostic> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#InVitroDiagnostic> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device intended to be used in vitro for the examination of specimens derived from the human body."@en .
+<http://www.uoc.edu/eudamed#InVitroDiagnostic> <http://www.w3.org/2000/01/rdf-schema#label> "In Vitro Diagnostic"@en .
+# 
+# http://www.uoc.edu/eudamed#Incident
+<http://www.uoc.edu/eudamed#Incident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#Incident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> _:genid2 .
+_:genid2 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.uoc.edu/eudamed#Device> .
+_:genid2 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/eudamed#involvesDevice> .
+_:genid2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/eudamed#Incident> <http://www.w3.org/2000/01/rdf-schema#comment> "A reported incident or adverse event associated with a specific medical device."@en .
+<http://www.uoc.edu/eudamed#Incident> <http://www.w3.org/2000/01/rdf-schema#label> "Incident"@en .
+# 
+# http://www.uoc.edu/eudamed#InfectionRisk
+<http://www.uoc.edu/eudamed#InfectionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to biological contamination and subsequent infection."@en .
+<http://www.uoc.edu/eudamed#InfectionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Infection Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#InjuryRisk
+<http://www.uoc.edu/eudamed#InjuryRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk that can cause physical harm or injury to a patient or user."@en .
+<http://www.uoc.edu/eudamed#InjuryRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Injury Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#InterferenceRisk
+<http://www.uoc.edu/eudamed#InterferenceRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk caused by electromagnetic or physical interference affecting device performance."@en .
+<http://www.uoc.edu/eudamed#InterferenceRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Interference Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#MalfunctionRisk
+<http://www.uoc.edu/eudamed#MalfunctionRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk associated with the failure of a device to perform its intended function."@en .
+<http://www.uoc.edu/eudamed#MalfunctionRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Malfunction Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#MaterialRisk
+<http://www.uoc.edu/eudamed#MaterialRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk associated with the degradation, wear, or toxicity of device materials."@en .
+<http://www.uoc.edu/eudamed#MaterialRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Material Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#NearMissIncident
+<http://www.uoc.edu/eudamed#NearMissIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident involving a medical device that did not result in patient harm or adverse health outcomes, but had the potential to do so if it had not been intercepted or due to chance."@en .
+<http://www.uoc.edu/eudamed#NearMissIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Near Miss Incident"@en .
+# 
+# http://www.uoc.edu/eudamed#Organization
+<http://www.uoc.edu/eudamed#Organization> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#Organization> <http://www.w3.org/2000/01/rdf-schema#comment> "The manufacturer or organization responsible for the medical device."@en .
+<http://www.uoc.edu/eudamed#Organization> <http://www.w3.org/2000/01/rdf-schema#label> "Organization"@en .
+# 
+# http://www.uoc.edu/eudamed#RadiationRisk
+<http://www.uoc.edu/eudamed#RadiationRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk related to unintended or excessive exposure to radiation from a device."@en .
+<http://www.uoc.edu/eudamed#RadiationRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Radiation Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#Recall
+<http://www.uoc.edu/eudamed#Recall> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#Recall> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#Recall> <http://www.w3.org/2000/01/rdf-schema#comment> "A corrective action taken to remove a specific medical device from the market."@en .
+<http://www.uoc.edu/eudamed#Recall> <http://www.w3.org/2000/01/rdf-schema#label> "Recall"@en .
+# 
+# http://www.uoc.edu/eudamed#Risk
+<http://www.uoc.edu/eudamed#Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "An identified risk associated with a medical device, categorized according to the IMDRF nomenclature."@en .
+<http://www.uoc.edu/eudamed#Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#RiskClass
+<http://www.uoc.edu/eudamed#RiskClass> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#RiskClass> <http://www.w3.org/2000/01/rdf-schema#comment> "The regulatory risk classification of a medical device or in vitro diagnostic device according to European regulations (MDR and IVDR)."@en .
+<http://www.uoc.edu/eudamed#RiskClass> <http://www.w3.org/2000/01/rdf-schema#label> "Risk Class"@en .
+# 
+# http://www.uoc.edu/eudamed#SafetyAlert
+<http://www.uoc.edu/eudamed#SafetyAlert> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#comment> "A notification issued to provide important safety information regarding a medical device."@en .
+<http://www.uoc.edu/eudamed#SafetyAlert> <http://www.w3.org/2000/01/rdf-schema#label> "Safety Alert"@en .
+# 
+# http://www.uoc.edu/eudamed#SelfTestDevice
+<http://www.uoc.edu/eudamed#SelfTestDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "An in vitro diagnostic device intended to be used by a layperson."@en .
+<http://www.uoc.edu/eudamed#SelfTestDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Self Test Device"@en .
+# 
+# http://www.uoc.edu/eudamed#SeniorIncident
+<http://www.uoc.edu/eudamed#SeniorIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#SeniorIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#SeniorIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "A reported medical device incident where the affected patient is a senior citizen (over 65 years old)."@en .
+<http://www.uoc.edu/eudamed#SeniorIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Senior Incident"@en .
+# 
+# http://www.uoc.edu/eudamed#SeriousIncident
+<http://www.uoc.edu/eudamed#SeriousIncident> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Incident> .
+<http://www.uoc.edu/eudamed#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#comment> "An incident that directly or indirectly led to severe health deterioration or death of a patient."@en .
+<http://www.uoc.edu/eudamed#SeriousIncident> <http://www.w3.org/2000/01/rdf-schema#label> "Serious Incident"@en .
+# 
+# http://www.uoc.edu/eudamed#SingleUseDevice
+<http://www.uoc.edu/eudamed#SingleUseDevice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Device> .
+<http://www.uoc.edu/eudamed#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#comment> "A medical device intended to be used on an individual patient during a single procedure."@en .
+<http://www.uoc.edu/eudamed#SingleUseDevice> <http://www.w3.org/2000/01/rdf-schema#label> "Single Use Device"@en .
+# 
+# http://www.uoc.edu/eudamed#SoftwareRisk
+<http://www.uoc.edu/eudamed#SoftwareRisk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#Risk> .
+<http://www.uoc.edu/eudamed#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#comment> "A risk arising from software errors, bugs, or failures in a medical device."@en .
+<http://www.uoc.edu/eudamed#SoftwareRisk> <http://www.w3.org/2000/01/rdf-schema#label> "Software Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#UserNotice
+<http://www.uoc.edu/eudamed#UserNotice> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Class> .
+<http://www.uoc.edu/eudamed#UserNotice> <http://www.w3.org/2000/01/rdf-schema#subClassOf> <http://www.uoc.edu/eudamed#FSCA> .
+<http://www.uoc.edu/eudamed#UserNotice> <http://www.w3.org/2000/01/rdf-schema#comment> "A communication sent to device users regarding its safe usage or updates."@en .
+<http://www.uoc.edu/eudamed#UserNotice> <http://www.w3.org/2000/01/rdf-schema#label> "User Notice"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Individuals
+# #
+# #################################################################
+# 
+# 
+# http://dbpedia.org/resource/Medical_device
+<http://dbpedia.org/resource/Medical_device> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medical_device> <http://www.w3.org/2002/07/owl#sameAs> <http://www.uoc.edu/eudamed#DEV-001> .
+<http://dbpedia.org/resource/Medical_device> <http://www.w3.org/2000/01/rdf-schema#comment> "An instrument, apparatus, implant, in vitro reagent, or similar article intended for use in the diagnosis, prevention, or treatment of disease or other conditions."@en .
+<http://dbpedia.org/resource/Medical_device> <http://www.w3.org/2000/01/rdf-schema#label> "Medical device"@en .
+# 
+# http://www.uoc.edu/eudamed#DEV-001
+# 
+# http://dbpedia.org/resource/Medtronic
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2002/07/owl#sameAs> <http://www.uoc.edu/eudamed#MAN-001> .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2000/01/rdf-schema#comment> "A global producer of medical devices and therapies, headquartered in Ireland, that operates primarily in the healthcare and biotechnology industries."@en .
+<http://dbpedia.org/resource/Medtronic> <http://www.w3.org/2000/01/rdf-schema#label> "Medtronic"@en .
+# 
+# http://www.uoc.edu/eudamed#MAN-001
+# 
+# http://dbpedia.org/resource/Risk
+<http://dbpedia.org/resource/Risk> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://dbpedia.org/resource/Risk> <http://www.w3.org/2002/07/owl#sameAs> <http://www.uoc.edu/eudamed#RSK-003> .
+<http://dbpedia.org/resource/Risk> <http://www.w3.org/2000/01/rdf-schema#comment> "The possibility of something bad happening, often defined as the combination of the probability of a hazardous event and its negative consequences."@en .
+<http://dbpedia.org/resource/Risk> <http://www.w3.org/2000/01/rdf-schema#label> "Risk"@en .
+# 
+# http://www.uoc.edu/eudamed#RSK-003
+# 
+# http://www.uoc.edu/eudamed#DEV-001
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/eudamed#ClassIII> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/eudamed#ImplantableActiveDevice> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#hasManufacturer> <http://www.uoc.edu/eudamed#MAN-001> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#device_name> "HeartMate 3 VLAD" .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#intended_purpose> "Ventricular assist device for end-stage heart failure" .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#is_active> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#is_implantable> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#is_ivd> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#is_reusable> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#regulatory_frame> "MDR" .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.uoc.edu/eudamed#udi_di> "(01)00380740009095" .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.w3.org/2000/01/rdf-schema#comment> "An instance representing the HeartMate 3 LVAD medical device."@en .
+<http://www.uoc.edu/eudamed#DEV-001> <http://www.w3.org/2000/01/rdf-schema#label> "DEV-001"@en .
+# 
+# http://www.uoc.edu/eudamed#FSCA-001
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/eudamed#SafetyAlert> .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#resolvesIncident> <http://www.uoc.edu/eudamed#INC-001> .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#action_date> "2024-02-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#countries_affected> "EU-wide" .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#description> "Safety alert issued to all implanting centres regarding anticoagulation protocol update for HeartMate 3 to reduce device thrombosis risk. INR target range revised to 2.0–3.0." .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#devices_affected> "850"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#eudamed_fsca_ref> "EU-FSCA-2024-000001" .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#scope> "All HeartMate 3 LVAD units implanted since 2020" .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.uoc.edu/eudamed#status> "Open" .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#comment> "An instance representing a specific field safety corrective action."@en .
+<http://www.uoc.edu/eudamed#FSCA-001> <http://www.w3.org/2000/01/rdf-schema#label> "FSCA-001"@en .
+# 
+# http://www.uoc.edu/eudamed#INC-001
+<http://www.uoc.edu/eudamed#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/eudamed#SeriousIncident> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#causedByRisk> <http://www.uoc.edu/eudamed#RSK-003> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#involvesDevice> <http://www.uoc.edu/eudamed#DEV-001> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#reportingEntity> <http://www.uoc.edu/eudamed#MAN-001> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#corrective_action_taken> "true"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#country_reported> "Germany" .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#description> "Patient implanted with HeartMate 3 LVAD developed ischemic stroke 6 months post-implant. Device thrombus confirmed by echocardiography." .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#detection_date> "2024-01-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#eudamed_incident_ref> "EU-INC-2024-000001" .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#event_date> "2024-01-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#outcome> "Serious patient injury - embolic stroke" .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#patient_age> "58"^^<http://www.w3.org/2001/XMLSchema#integer> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#patient_sex> "Male" .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.uoc.edu/eudamed#report_date> "2024-01-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.w3.org/2000/01/rdf-schema#comment> "An instance representing a specific reported medical device incident."@en .
+<http://www.uoc.edu/eudamed#INC-001> <http://www.w3.org/2000/01/rdf-schema#label> "INC-001"@en .
+# 
+# http://www.uoc.edu/eudamed#MAN-001
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/eudamed#Organization> .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.uoc.edu/eudamed#authorization_number> "IE/2017/001234" .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.uoc.edu/eudamed#competent_authority> "Health Products Regulatory Authority (HPRA)" .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.uoc.edu/eudamed#contact_email> "regulatory@medtronic.com" .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.uoc.edu/eudamed#country> "Ireland" .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.uoc.edu/eudamed#eudamed_srn> "SRN-IE-MED-0001" .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.uoc.edu/eudamed#name> "Medtronic plc" .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.w3.org/2000/01/rdf-schema#comment> "An instance representing the device manufacturer Medtronic plc."@en .
+<http://www.uoc.edu/eudamed#MAN-001> <http://www.w3.org/2000/01/rdf-schema#label> "MAN-001"@en .
+# 
+# http://www.uoc.edu/eudamed#RSK-003
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#NamedIndividual> .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.uoc.edu/eudamed#InjuryRisk> .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> _:genid3 .
+_:genid3 <http://www.w3.org/2002/07/owl#someValuesFrom> <http://www.uoc.edu/eudamed#ImplantableActiveDevice> .
+_:genid3 <http://www.w3.org/2002/07/owl#onProperty> <http://www.uoc.edu/eudamed#affected_device_type> .
+_:genid3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#Restriction> .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.uoc.edu/eudamed#description> "Thrombus formation on device surface causing embolic events" .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.uoc.edu/eudamed#imdrf_code> "A0201" .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.uoc.edu/eudamed#probability> "Low" .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.uoc.edu/eudamed#risk_category> "Patient Harm" .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.uoc.edu/eudamed#risk_name> "Thrombosis - device-related" .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.uoc.edu/eudamed#severity> "Critical" .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.w3.org/2000/01/rdf-schema#comment> "An instance representing the identified risk of thrombosis associated with a device."@en .
+<http://www.uoc.edu/eudamed#RSK-003> <http://www.w3.org/2000/01/rdf-schema#label> "RSK-003"@en .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    General axioms
+# #
+# #################################################################
+# 
+# 
+_:genid4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid4 <http://www.w3.org/2002/07/owl#members> _:genid10 .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid9 .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid8 .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid7 .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid6 .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid5 .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#SingleUseDevice> .
+_:genid5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#SelfTestDevice> .
+_:genid6 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#InVitroDiagnostic> .
+_:genid7 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#ImplantableActiveDevice> .
+_:genid8 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#ActiveImplant> .
+_:genid9 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#ActiveDevice> .
+_:genid10 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid11 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid11 <http://www.w3.org/2002/07/owl#members> _:genid21 .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid20 .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid19 .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid18 .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid17 .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid16 .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid15 .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid14 .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid13 .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid12 .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#SoftwareRisk> .
+_:genid12 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#RadiationRisk> .
+_:genid13 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#MaterialRisk> .
+_:genid14 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#MalfunctionRisk> .
+_:genid15 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#InterferenceRisk> .
+_:genid16 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#InjuryRisk> .
+_:genid17 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#InfectionRisk> .
+_:genid18 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#DiagnosticRisk> .
+_:genid19 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#CybersecurityRisk> .
+_:genid20 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#ContaminationRisk> .
+_:genid21 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+_:genid22 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2002/07/owl#AllDisjointClasses> .
+_:genid22 <http://www.w3.org/2002/07/owl#members> _:genid26 .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid25 .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid24 .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid23 .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#UserNotice> .
+_:genid23 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#SafetyAlert> .
+_:genid24 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#Recall> .
+_:genid25 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <http://www.uoc.edu/eudamed#InSituCorrection> .
+_:genid26 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+# 
+# 
+# 
+# #################################################################
+# #
+# #    Rules
+# #
+# #################################################################
+# 
+# 
+<urn:swrl:var#d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#i> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#age> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+<urn:swrl:var#r> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Variable> .
+_:genid27 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid27 <http://www.w3.org/2003/11/swrl#body> _:genid30 .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid28 .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid29 .
+_:genid29 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid29 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#ClassIII> .
+_:genid29 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid28 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid31 .
+_:genid31 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid31 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#Device> .
+_:genid31 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid30 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid27 <http://www.w3.org/2003/11/swrl#head> _:genid32 .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid33 .
+_:genid33 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#d> .
+_:genid33 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#HighRiskDevice> .
+_:genid33 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid32 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid34 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid34 <http://www.w3.org/2003/11/swrl#body> _:genid41 .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid39 .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid35 .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid36 .
+_:genid36 <http://www.w3.org/2003/11/swrl#arguments> _:genid38 .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid37 .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> "50"^^<http://www.w3.org/2001/XMLSchema#integer> .
+_:genid37 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> <urn:swrl:var#age> .
+_:genid38 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/1999/02/22-rdf-syntax-ns#List> .
+_:genid36 <http://www.w3.org/2003/11/swrl#builtin> <http://www.w3.org/2003/11/swrlb#greaterThan> .
+<http://www.w3.org/2003/11/swrlb#greaterThan> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Builtin> .
+_:genid36 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#BuiltinAtom> .
+_:genid35 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid40 .
+_:genid40 <http://www.w3.org/2003/11/swrl#argument2> <urn:swrl:var#age> .
+_:genid40 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid40 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/eudamed#patient_age> .
+_:genid40 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid39 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid42 .
+_:genid42 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid42 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#Incident> .
+_:genid42 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid41 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid34 <http://www.w3.org/2003/11/swrl#head> _:genid43 .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid44 .
+_:genid44 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#i> .
+_:genid44 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#SeniorIncident> .
+_:genid44 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid43 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid45 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#Imp> .
+_:genid45 <http://www.w3.org/2003/11/swrl#body> _:genid48 .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> _:genid46 .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid47 .
+_:genid47 <http://www.w3.org/2003/11/swrl#argument2> "Critical" .
+_:genid47 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid47 <http://www.w3.org/2003/11/swrl#propertyPredicate> <http://www.uoc.edu/eudamed#severity> .
+_:genid47 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#DatavaluedPropertyAtom> .
+_:genid46 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid49 .
+_:genid49 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid49 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#Risk> .
+_:genid49 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid48 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+_:genid45 <http://www.w3.org/2003/11/swrl#head> _:genid50 .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#rest> <http://www.w3.org/1999/02/22-rdf-syntax-ns#nil> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#first> _:genid51 .
+_:genid51 <http://www.w3.org/2003/11/swrl#argument1> <urn:swrl:var#r> .
+_:genid51 <http://www.w3.org/2003/11/swrl#classPredicate> <http://www.uoc.edu/eudamed#CriticalRisk> .
+_:genid51 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#ClassAtom> .
+_:genid50 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2003/11/swrl#AtomList> .
+# Generated by the OWL API (version 5.1.18) https://github.com/owlcs/owlapi/
